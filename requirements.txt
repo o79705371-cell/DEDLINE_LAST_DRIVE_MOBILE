@@ -1,0 +1,4 @@
+--find-links wheels
+--extra-index-url https://archive.panda3d.org/
+panda3d==1.11.0
+np4android==2.5.5
