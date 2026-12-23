@@ -12,9 +12,6 @@ jobs:
       - name: Panda3D wheels
         run: |
           pip install --pre --extra-index-url https://archive.panda3d.org/ panda3d setuptools
-          mkdir wheels
-          wget -P wheels https://rdb.name/panda3d-1.11.0-cp313-cp313-android_arm64.whl
-          sed -i '1i --find-links wheels' requirements.txt
       - name: Build AAB
         run: python setup.py bdist_apps
       - name: AAB to APK
